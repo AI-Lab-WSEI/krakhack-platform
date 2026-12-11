@@ -1,0 +1,9 @@
+{
+  "partners": [
+    {
+      "id": "your-partner",
+      "name": "Your partner",
+      "isPlaceholder": true
+    }
+  ]
+}

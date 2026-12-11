@@ -1,0 +1,12 @@
+{
+  "gallery": [
+    {
+      "id": "1",
+      "url": "/assets/marble-texture.png",
+      "alt": "Sample gallery image",
+      "caption": "Replace with your own event photos (Cloudinary URLs or files in public/)",
+      "category": "hackathon",
+      "year": "2026"
+    }
+  ]
+}

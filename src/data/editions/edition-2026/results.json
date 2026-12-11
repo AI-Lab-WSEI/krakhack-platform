@@ -1,0 +1,88 @@
+{
+  "event": "AI Krak Hack 2026",
+  "date": "27-28 marca 2026",
+  "challenges": {
+    "geospatial": {
+      "name": "Smart Infrastructure Challenge",
+      "description": "Optymalizacja infrastruktury rowerowej Krakowa z wykorzystaniem danych GIS",
+      "results": [
+        {
+          "teamId": "team-alpha",
+          "placement": 1,
+          "scores": {
+            "innovation": 18,
+            "technicalValue": 18,
+            "usefulness": 18,
+            "presentationQuality": 18,
+            "total": 72
+          }
+        },
+        {
+          "teamId": "team-beta",
+          "placement": 2,
+          "scores": {
+            "innovation": 16,
+            "technicalValue": 17,
+            "usefulness": 16,
+            "presentationQuality": 17,
+            "total": 66
+          }
+        }
+      ],
+      "maxScorePerCategory": 20,
+      "maxTotal": 80
+    },
+    "process-automation": {
+      "name": "Process-to-Automation Copilot",
+      "description": "Analiza i automatyzacja procesów biznesowych z wykorzystaniem AI",
+      "results": [
+        {
+          "teamId": "team-gamma",
+          "placement": 1,
+          "scores": {
+            "innovation": 17,
+            "technicalValue": 16,
+            "usefulness": 17,
+            "presentationQuality": 16,
+            "total": 66
+          }
+        }
+      ],
+      "maxScorePerCategory": 20,
+      "maxTotal": 80
+    }
+  },
+  "specialMentions": [
+    {
+      "teamId": "team-gamma",
+      "award": "Wyróżnienie specjalne",
+      "reason": "Sample special mention."
+    }
+  ],
+  "scoringCategories": [
+    {
+      "id": "innovation",
+      "label": "Innowacyjność",
+      "maxScore": 20
+    },
+    {
+      "id": "technicalValue",
+      "label": "Wartość techniczna",
+      "maxScore": 20
+    },
+    {
+      "id": "usefulness",
+      "label": "Użyteczność",
+      "maxScore": 20
+    },
+    {
+      "id": "presentationQuality",
+      "label": "Jakość prezentacji",
+      "maxScore": 20
+    }
+  ],
+  "_meta": {
+    "lastUpdated": "2026-03-29",
+    "updatedBy": "sample data (real results are in the production database)"
+  }
+}

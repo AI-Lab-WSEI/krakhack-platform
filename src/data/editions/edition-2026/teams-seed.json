@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "team-alpha",
+    "name": "Team Alpha",
+    "placement": 1,
+    "placement_label": "1. miejsce — Infrastructure",
+    "special_mention": null,
+    "challenge": "geospatial",
+    "members": [
+      "Participant A1",
+      "Participant A2",
+      "Participant A3"
+    ],
+    "university": "",
+    "project_name": "Sample project: bike-lane planning",
+    "short_description": "Sample entry: decision support for planning new bike lanes from open GIS data.",
+    "full_description": [
+      "Sample description. Real team entries live in the production database, not in this repository."
+    ],
+    "key_features": [
+      "Hexagon grid over the city",
+      "Clustering of candidate areas",
+      "Shortest-path routing on the street graph"
+    ],
+    "technologies": [
+      "Python",
+      "GIS",
+      "OpenStreetMap"
+    ],
+    "images": [],
+    "presentation_file": ""
+  },
+  {
+    "slug": "team-beta",
+    "name": "Team Beta",
+    "placement": 2,
+    "placement_label": "2. miejsce — Infrastructure",
+    "special_mention": null,
+    "challenge": "geospatial",
+    "members": [
+      "Participant B1",
+      "Participant B2",
+      "Participant B3"
+    ],
+    "university": "",
+    "project_name": "Sample project: traffic simulation",
+    "short_description": "Sample entry: agent-based simulation of cycling traffic.",
+    "full_description": [
+      "Sample description. Real team entries live in the production database, not in this repository."
+    ],
+    "key_features": [
+      "Agent-based simulation",
+      "Validation against counters",
+      "Hourly capacity dashboard"
+    ],
+    "technologies": [
+      "Python",
+      "Java",
+      "OpenStreetMap"
+    ],
+    "images": [],
+    "presentation_file": ""
+  },
+  {
+    "slug": "team-gamma",
+    "name": "Team Gamma",
+    "placement": 1,
+    "placement_label": "1. miejsce — Process Automation",
+    "special_mention": "Wyróżnienie specjalne — przykład",
+    "challenge": "process-automation",
+    "members": [
+      "Participant C1",
+      "Participant C2"
+    ],
+    "university": "",
+    "project_name": "Sample project: process mining copilot",
+    "short_description": "Sample entry: discovers process bottlenecks from event logs and suggests automations.",
+    "full_description": [
+      "Sample description. Real team entries live in the production database, not in this repository."
+    ],
+    "key_features": [
+      "Process map from event logs",
+      "Bottleneck detection",
+      "Automation readiness score"
+    ],
+    "technologies": [
+      "TypeScript",
+      "React",
+      "LLM"
+    ],
+    "images": [],
+    "presentation_file": ""
+  }
+]
